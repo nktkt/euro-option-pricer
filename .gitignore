@@ -1,0 +1,12 @@
+# C++ build
+cpp/build/
+
+# Rust build
+rust/target/
+
+# IDE / tooling
+.vscode/
+.idea/
+*.swp
+.DS_Store
+cpp/.cache/
